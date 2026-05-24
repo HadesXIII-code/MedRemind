@@ -1,0 +1,33 @@
+# Built artifacts and Gradle directories
+.gradle/
+.kotlin/
+build/
+/build
+
+# Android Studio and IDE configs
+.idea/
+*.iml
+*.ipr
+*.iws
+.navigation/
+
+# Keys, credentials, and local properties
+local.properties
+.env
+.dev.env.json
+*.keystore
+!debug.keystore # Usually keep template debug keys, but can ignore custom ones if needed
+
+# OS and system files
+.DS_Store
+Thumbs.db
+*.bak
+*.log
+
+# Generated test and report files
+/captures/
+.externalNativeBuild/
+.cxx/
+as_driver/
+capture/
+/.build-outputs/
